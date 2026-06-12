@@ -1,18 +1,10 @@
 # 📦 Сериализация и Десериализация в Python
 
-Учебный проект для изучения работы с сохранением и восстановлением объектов в Python с использованием **Pickle** и **JSON**.
+Изучение работы с сохранением и восстановлением объектов в Python с использованием **Pickle** и **JSON**.
 
 ![Python](https://img.shields.io/badge/Python-3.7+-3776ab?style=for-the-badge&logo=python&logoColor=white)
 ![Pickle](https://img.shields.io/badge/Pickle-Binary-FF6B6B?style=for-the-badge)
 ![JSON](https://img.shields.io/badge/JSON-Text-FFD93D?style=for-the-badge)
-
----
-
-## 🎯 Цель проекта
-
-Понимание различий между форматами сериализации данных:
-- **Pickle** — бинарный формат для Python-объектов
-- **JSON** — текстовый формат для универсальной совместимости
 
 ---
 
